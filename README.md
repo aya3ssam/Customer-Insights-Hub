@@ -1,3 +1,4 @@
+
 🛒 Customer Insights Hub
 
 ## 📌 Project Overview
@@ -28,3 +29,5 @@ The primary objective of this project is to analyze customer behavior and identi
 ## 🏷️ Brand Performance & Sales Breakdown
 - **Primary Brand Share:** Dominates the market with **71.99%** ($5.77 Million).
 - **Secondary Brand Share:** Accounts for **28.01%** ($2.24 Million).
+
+
