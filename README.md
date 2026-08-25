@@ -1,3 +1,4 @@
+<img width="628" height="420" alt="photo_5796650431948722427_x (1)" src="https://github.com/user-attachments/assets/d99960a1-95f4-4e76-a1df-bab133d28dcd" />
 
 🛒 Customer Insights Hub
 
